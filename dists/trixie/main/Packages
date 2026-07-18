@@ -88,6 +88,21 @@ Section: misc
 Priority: optional
 Description: jm-util
 
+Package: jm-util
+Version: 0.3.2-1
+Architecture: amd64
+Maintainer: Jan Matějka <jan@matejka.ninja>
+Installed-Size: 939
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 4.3), libstdc++6 (>= 13.1), zsh, xdgenv
+Filename: dists/trixie/main/binary-amd64/jm-util_0.3.2-1_amd64.deb
+Size: 273332
+MD5sum: 94401548c3f5022436ccc9de07e2b681
+SHA1: 8f32047f8addbca78c1cdb9f28cef6d201df04e8
+SHA256: 3a9613fc7986f98ff2e3ef6df5b1f4cda85e980a99a3ad8afed6fab2fb2ddd33
+Section: misc
+Priority: optional
+Description: jm-util
+
 Package: jm-util-dbgsym
 Source: jm-util
 Version: 0.2.0-1
@@ -141,6 +156,24 @@ Section: debug
 Priority: optional
 Description: debug symbols for jm-util
 Build-Ids: c110dbab8c204def74d2591dd5440b0f39c3a4e7 ee5c9a5eca06011b88888306d2160384d5a894ed
+
+Package: jm-util-dbgsym
+Source: jm-util
+Version: 0.3.2-1
+Auto-Built-Package: debug-symbols
+Architecture: amd64
+Maintainer: Jan Matějka <jan@matejka.ninja>
+Installed-Size: 3627
+Depends: jm-util (= 0.3.2-1)
+Filename: dists/trixie/main/binary-amd64/jm-util-dbgsym_0.3.2-1_amd64.deb
+Size: 3010440
+MD5sum: b6ee8c3269a0548c94f547831dbb637c
+SHA1: 0c51077353b48a8f6ee49ad403431132f2af9344
+SHA256: bb45574c970a76c3000b96e12887b7a05ee5bc76cb9b963ec12409c740ec12ac
+Section: debug
+Priority: optional
+Description: debug symbols for jm-util
+Build-Ids: 66dbf56ac48d92dea591b981cba13abc16d250af c110dbab8c204def74d2591dd5440b0f39c3a4e7
 
 Package: podman-compose
 Version: 1.5.0-1
