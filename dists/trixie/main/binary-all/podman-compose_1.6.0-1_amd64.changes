@@ -1,0 +1,34 @@
+Format: 1.8
+Date: Sat, 18 Jul 2026 12:56:08 +0200
+Source: podman-compose
+Binary: podman-compose
+Architecture: source all
+Version: 1.6.0-1
+Distribution: UNRELEASED
+Urgency: medium
+Maintainer: Debian Python Team <team+python@tracker.debian.org>
+Changed-By: Jan Matejka <jmatejka01@gmail.com>
+Description:
+ podman-compose - Run docker-compose.yml using podman
+Changes:
+ podman-compose (1.6.0-1) UNRELEASED; urgency=medium
+ .
+   * Non-maintainer upload.
+Checksums-Sha1:
+ 566f449ecb9ebe97e43c484a124fe0f0c5cb687d 1329 podman-compose_1.6.0-1.dsc
+ 3f473e325a07e36969ca8011f3e3942db912f5bc 155242 podman-compose_1.6.0.orig.tar.gz
+ 306c38ae4f5acb1bb522d83e6cf4879191233579 4652 podman-compose_1.6.0-1.debian.tar.xz
+ 9e83361e2ade8d4c0c84d39dd433cee1dd07a6b5 62776 podman-compose_1.6.0-1_all.deb
+ b5ae8fdeb570958e54f3d136081ebdb04e5cede0 6470 podman-compose_1.6.0-1_amd64.buildinfo
+Checksums-Sha256:
+ 8784203ce3319ba5988b6d36c5df5c3d57c020e5add1f6768eba821317fe0a5d 1329 podman-compose_1.6.0-1.dsc
+ 23c189f8267a3438a064d58904ddfeabac44b612e75005ffe7fc3116a2dfdf9a 155242 podman-compose_1.6.0.orig.tar.gz
+ f3019f7588f35bbffa9e2e3797020cdfe2e10868a9d1117a679b91f0eef007a0 4652 podman-compose_1.6.0-1.debian.tar.xz
+ c31ab3680aa01dcca82010d63921d486abbf542808bbce3ee499ed3f60100916 62776 podman-compose_1.6.0-1_all.deb
+ 16e60299208f88751f774ac0b9de6767db1c9504321cbebb4f0d8e7b3618544b 6470 podman-compose_1.6.0-1_amd64.buildinfo
+Files:
+ 4e6a58437cb8ab24416b59e5f72aa946 1329 admin optional podman-compose_1.6.0-1.dsc
+ 8b1b93898abc66dd971e9fd0c59f8781 155242 admin optional podman-compose_1.6.0.orig.tar.gz
+ 7fcac56874060afd465e97b5f9d3e5e6 4652 admin optional podman-compose_1.6.0-1.debian.tar.xz
+ 822446a98bfd0abcc7bbba9a8b06c474 62776 admin optional podman-compose_1.6.0-1_all.deb
+ bd0e34a257b3efc560c31bf0a2c4c7e2 6470 admin optional podman-compose_1.6.0-1_amd64.buildinfo
