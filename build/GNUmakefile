@@ -11,3 +11,4 @@ index.html: doc/README.rst
 release:
 
 	zsh build/release.zsh $(KEY)
+	git commit -a -m 'dists: make'
