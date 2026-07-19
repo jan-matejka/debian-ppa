@@ -33,6 +33,26 @@ Description: Run docker-compose.yml using podman
  The main objective of this project is to be able to run docker-compose.yml
  unmodified and rootless.
 
+Package: podman-compose
+Version: 1.6.0-1
+Architecture: all
+Maintainer: Debian Python Team <team+python@tracker.debian.org>
+Installed-Size: 302
+Depends: python3-dotenv, python3-yaml, python3:any
+Recommends: podman
+Filename: dists/trixie/main/binary-all/podman-compose_1.6.0-1_all.deb
+Size: 62776
+MD5sum: 822446a98bfd0abcc7bbba9a8b06c474
+SHA1: 9e83361e2ade8d4c0c84d39dd433cee1dd07a6b5
+SHA256: c31ab3680aa01dcca82010d63921d486abbf542808bbce3ee499ed3f60100916
+Section: admin
+Priority: optional
+Homepage: https://github.com/containers/podman-compose
+Description: Run docker-compose.yml using podman
+ An implementation of docker-compose with podman backend.
+ The main objective of this project is to be able to run docker-compose.yml
+ unmodified and rootless.
+
 Package: xdgenv
 Version: 0.2.0-1
 Architecture: all
