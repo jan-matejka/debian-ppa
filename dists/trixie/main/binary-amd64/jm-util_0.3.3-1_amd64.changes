@@ -1,0 +1,33 @@
+Format: 1.8
+Date: Sun, 19 Jul 2026 15:13:20 +0000
+Source: jm-util
+Binary: jm-util jm-util-dbgsym
+Architecture: amd64
+Version: 0.3.3-1
+Distribution: UNRELEASED
+Urgency: medium
+Maintainer: Jan Matějka <jan@matejka.ninja>
+Changed-By: Jan Matejka <jmatejka01@gmail.com>
+Description:
+ jm-util    - jm-util
+Changes:
+ jm-util (0.3.3-1) UNRELEASED; urgency=medium
+ .
+   [ Jan Matějka ]
+   * ft: add git-lint
+   * rf(oci): Containerfile multirefactor
+   * fx: make packages - remove debian cargo from the image
+   * fx(#build): cargo builds under debuild
+   * fx(#build): cargo build with --release
+Checksums-Sha1:
+ ff009823031e61dc6aadfd0932bf10835be0aba3 758996 jm-util-dbgsym_0.3.3-1_amd64.deb
+ e5afd2e3c5a8844a070e30ff7fadee94fe16bd35 5557 jm-util_0.3.3-1_amd64.buildinfo
+ 7a3dd8fb5b8678a51524f9e6f19bfe0e73d79f79 1385940 jm-util_0.3.3-1_amd64.deb
+Checksums-Sha256:
+ c946d7b382a835f9d814286cb6da07a32ed3b0265512e4fe2e765799bbf28549 758996 jm-util-dbgsym_0.3.3-1_amd64.deb
+ e3689548190e96a1cd5e38067d343f59506d2d1dc5f076b90553dc896bdecc72 5557 jm-util_0.3.3-1_amd64.buildinfo
+ c64e8991480000f232511890c5c7a223ca59d463e483abee772228dc6e4b467b 1385940 jm-util_0.3.3-1_amd64.deb
+Files:
+ 25daed3a3c995651074fec5e17e46c36 758996 debug optional jm-util-dbgsym_0.3.3-1_amd64.deb
+ 3d727d4d5772e6131f58501720bffd3c 5557 misc optional jm-util_0.3.3-1_amd64.buildinfo
+ 53a8128877dd5e0a9ec31337c61e317c 1385940 misc optional jm-util_0.3.3-1_amd64.deb
