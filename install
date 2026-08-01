@@ -1,0 +1,33 @@
+#!/bin/sh
+
+set -eu
+
+SELF="${0##*/}"
+
+url=https://jan-matejka.github.io/debian-ppa
+key_url=$url/jma-ppa.key
+key_file=/etc/apt/trusted.gpg.d/jma-ppa.key
+key_fp=D059E95DB734392F42329FF6AD577215EA45A9341EA1773712FEA1693F291BD658EC029314ED8CC2FBE81E011EBB37CA691C591F2B524183A4D7D908
+codename=$(awk -F= '$1=="VERSION_CODENAME" {print $2}' /etc/os-release)
+
+src_file_url=$url/dists/$codename/jma-ppa.sources
+
+apt-get install -y gnupg2 curl
+
+tmp=$(mktemp)
+trap 'rm $tmp' EXIT
+
+curl -s --compressed $key_url -o $tmp
+
+dl_fp=$(gpg -q --show-keys --with-colons $tmp \
+  | awk -F: '$1 == "fpr" { printf $10 }')
+
+[ "$dl_fp" = "$key_fp" ] || {
+  printf "%s: fingerprint bad" $SELF
+  exit 1
+}
+
+install -m 0644 $tmp $key_file
+curl -s --compressed $src_file_url -o /etc/apt/sources.list.d/jma-ppa.sources
+
+apt-get update -y
