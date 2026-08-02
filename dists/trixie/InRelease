@@ -9,9 +9,9 @@ Codename: trixie
 Architectures: all amd64
 Components: main
 Description: Debian 13.0 Jan Matejka's PPA
-Date: Sun, 19 Jul 2026 15:17:12 +0000
+Date: Sun, 02 Aug 2026 09:24:17 +0000
 MD5Sum:
- ba8053f3e30eca3b022697a5ed30cec8              199 Release
+ 0b96cde252358d3d550d08bb27a74075              199 Release
  e0fba10d44a9e6367571321ef98e974d             9097 main/Packages
  1f7360af9d39a885eb9c8944aeb1f8e0             1100 main/Packages.gz
  28f578749ad5c1df6b293f7e17e27632             2620 main/Packages.xz
@@ -22,7 +22,7 @@ MD5Sum:
  13161d2b3c5ef8e2644ae8e38c3f2625              383 main/binary-amd64/Packages.gz
  7aea63feef00829a11f0a01d4361bce9             1844 main/binary-amd64/Packages.xz
 SHA1:
- b357c7f2b0dad6f65427d2febe420716728a15d5              199 Release
+ 04d24a3c4a75d06d0ce1708b7760f8bd9da8eeda              199 Release
  868c24b1350c4387c0c22d2df2cc44594794f43d             9097 main/Packages
  8dcd688456f97a8c9461b25d70e943a1b57deb95             1100 main/Packages.gz
  4cb58dd94d6de72868b2d2810b06673442d8a79c             2620 main/Packages.xz
@@ -33,7 +33,7 @@ SHA1:
  95b5455209aa2817db8bd1bf853c5aa06ca8edfd              383 main/binary-amd64/Packages.gz
  83e8cd61751f1914bfa6964fa154a315286fa390             1844 main/binary-amd64/Packages.xz
 SHA256:
- 361181bca641413f2d6f85c35af1129a2783f90eab33eac3b48191c0961d876b              199 Release
+ d2fd8e750584bc3515da401c573a10604fa0bc810aeab426c996a971ccc40a3f              199 Release
  44772c69b4f8dd6a9e1a837461e308e5938cd35a0194a296897e5e3cfea72bd0             9097 main/Packages
  e47e6e5a6512b1749cafdffae8ccaebb6fa3134a0cc6a8c0c70c97cfcdd36d3e             1100 main/Packages.gz
  b3341df2c12d3f8f894ffd589ca1bd3e9d36a8116450a4843f7f6a59528fef6d             2620 main/Packages.xz
@@ -44,7 +44,7 @@ SHA256:
  df52802b16abf48ef9f7ddb1322ccbbe77e96526e9d86f1e81c459ab48b3cb27              383 main/binary-amd64/Packages.gz
  07a2974fc07bcf08dcbc44886a16c31b6ff186802c846260263e6f36d98b95c3             1844 main/binary-amd64/Packages.xz
 SHA512:
- c1be77788735fcdb0a61991c99cff3303b1019b8c27c291e7fdc323e3186a8ad1d80ca7608bbc69b25a5b31a579aee6fd7f691b43df518d1d88da87ad9b02e70              199 Release
+ 9fb1eb4c179b264b320b3d274e0c6374e41e38c278660391a44083e6001d35b82ad594c63433674e44bcf69a747400bb45107109ee705f27a94db3494c007dbc              199 Release
  026e6e3bd564cce16a07846603929c2446e0f2ec3e28ccb6e20920b7ad1e735c43d511c62bf2889af7d792439a9fa90cb0d0f2f30b974f26e93ca6291e057b2e             9097 main/Packages
  7f97bb5e478d1537d92712a711941270f2162b34af5941297d9d33ae50987241702821f8e4a2cf23a6d3bff36d0f493a8acbd1c5586edb24f2fae063a58fcc5b             1100 main/Packages.gz
  da69ce27ad5168c4d4be8bc57990dce5ddf1f5e0e2f5ccaf628d6279550ca8c115a278932ef6ccd72cc546925fcfbc34d1909130893329d0696348a469973a20             2620 main/Packages.xz
@@ -56,8 +56,8 @@ SHA512:
  892fec0ae868dbd9b69638dc136f19a8aa4b90db7a383635e4ebcc174b881ba65a922f95b45b9b8cc788d23190cce8bb8fa18dc9dc287cd9fb37169f128d6b04             1844 main/binary-amd64/Packages.xz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQT76B4BHrs3ymkcWR8rUkGDpNfZCAUCalzqeQAKCRArUkGDpNfZ
-CMV5APsHKDpbKYFoCb8gfyweNr4WQzJG8SQPdXSRphid3Y9xeQD+P5ip40ugS/og
-3D3u3GiwnpG6nGhhTIw3pZL/2/VoygA=
-=EPaK
+iHUEARYKAB0WIQT76B4BHrs3ymkcWR8rUkGDpNfZCAUCam8MwQAKCRArUkGDpNfZ
+CM1vAP9h7gtBn/vpq+P+NdzUecccwXKXBqCSp4b8ViIQhgF6vwD/U3pitboHGhkE
+Fj8Y0Ry9kVBsuVZUo1v8auIdSHtncAQ=
+=7bkD
 -----END PGP SIGNATURE-----
