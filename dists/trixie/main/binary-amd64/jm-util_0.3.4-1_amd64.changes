@@ -1,0 +1,40 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Format: 1.8
+Date: Sat, 15 Aug 2026 21:48:53 +0200
+Source: jm-util
+Binary: jm-util jm-util-dbgsym
+Architecture: amd64
+Version: 0.3.4-1
+Distribution: unstable
+Urgency: medium
+Maintainer: Jan Matějka <jan@matejka.ninja>
+Changed-By: Jan Matejka <jmatejka01@gmail.com>
+Description:
+ jm-util    - jm-util
+Changes:
+ jm-util (0.3.4-1) unstable; urgency=medium
+ .
+   [ Jan Matějka ]
+   * ft(jm-alias): update aliases
+Checksums-Sha1:
+ 8011014db13b95a5b80f2b2c35fa62db80dfa0a5 759420 jm-util-dbgsym_0.3.4-1_amd64.deb
+ 883548b19b922353fa8efd32f87e2c81e15ec33f 5953 jm-util_0.3.4-1_amd64.buildinfo
+ e6b69e8b4fc6921e7b452db6cad38adbb141947f 1386296 jm-util_0.3.4-1_amd64.deb
+Checksums-Sha256:
+ 06b3ee4e4c4a35b4d91c16d2c6e7edc0ad038fdb987159e28ac59e8c9d586ff3 759420 jm-util-dbgsym_0.3.4-1_amd64.deb
+ f2b4a69b6b26c4972df0a7f8137a7e596e4f335c72dedd889c86e5aa78d8aa51 5953 jm-util_0.3.4-1_amd64.buildinfo
+ d15094d82b735764f1001556b2ce4ea91d7c7f0fd4b850ac5b71ce8840ac4002 1386296 jm-util_0.3.4-1_amd64.deb
+Files:
+ e409a1b30639e8dbe7072fd10004475f 759420 debug optional jm-util-dbgsym_0.3.4-1_amd64.deb
+ 04bb82a48cac3008a1b898c3fc72c9a4 5953 misc optional jm-util_0.3.4-1_amd64.buildinfo
+ 6f6df693f8c352f2c904b62f349a086e 1386296 misc optional jm-util_0.3.4-1_amd64.deb
+
+-----BEGIN PGP SIGNATURE-----
+
+iIsEARYKADMWIQT76B4BHrs3ymkcWR8rUkGDpNfZCAUCaoDC6RUcam1hdGVqa2Ew
+MUBnbWFpbC5jb20ACgkQK1JBg6TX2QgLHwEAy4+4f+cHT8iW/Cep3RzXKV3Ht7pT
+SYXUHGLqfBryzfIBAMQCGWnjX+ZkW05L1mzlR+mhwu6I1itF2Qevv2qU+NsM
+=CvL6
+-----END PGP SIGNATURE-----
