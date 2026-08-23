@@ -1,0 +1,59 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Format: 1.8
+Date: Sun, 23 Aug 2026 22:13:16 +0200
+Source: jm-util
+Binary: jm-util jm-util-dbgsym
+Architecture: amd64
+Version: 0.3.6-1
+Distribution: unstable
+Urgency: medium
+Maintainer: Jan Matějka <jan@matejka.ninja>
+Changed-By: Jan Matejka <jmatejka01@gmail.com>
+Description:
+ jm-util    - jm-util
+Changes:
+ jm-util (0.3.6-1) unstable; urgency=medium
+ .
+   [ Jan Matějka ]
+   * fx(completion): add missing commands and arguments
+   * ft(oci): build on top of ghcr.io/jan-matejka/debian
+   * ft(core/jm-tmux-autosession): keep org dir
+   * fx(core/jm-claude#doc): args
+   * ft(core/jm-container-env-setup): noop if not in git
+   * fx(completion): add separator
+   * rf: move jm-claude to its own module
+   * ft(core/jm-claude): add --no-workdir
+   * rf(jm-claude#doc): rename Howto -> USAGE
+   * rm(oci): do not bake in sources
+   * fx: master -> main; resistance is futile
+   * fx(jm-claude#tests): rf: move jm-claude to its own module
+   * ft(#build): add .dockerignore
+   * ft(jm-claude): -p implies --no-workdir
+   * ft: add jm-p-debug
+   * fx(jm-claude#doc): rm incorrect SEE ALSO section
+   * rm(#build): image target - broken and unused
+   * rf(#build): rename image/service dev -> work
+   * ft(#ci): add CI - build, push, & test
+   * fx(git-cif): CI tests - check /dev/tty works before using it
+Checksums-Sha1:
+ 07932a81f3a8e32a3b886bc20fe33cfff393aa24 760316 jm-util-dbgsym_0.3.6-1_amd64.deb
+ 227791d3d29ee1f36585cfd01b8561d9f2fcaca0 5953 jm-util_0.3.6-1_amd64.buildinfo
+ f4e64b36f01776404427ee5d7b45a866151f8863 1391628 jm-util_0.3.6-1_amd64.deb
+Checksums-Sha256:
+ 4b846576b09a71824dc6c452cf1251b3d82eeb756ee1481b2b69e83f8eac0c4f 760316 jm-util-dbgsym_0.3.6-1_amd64.deb
+ 312edeed3b233320387df742005603241170ecfb015bd66f4b3cdf590f2fe960 5953 jm-util_0.3.6-1_amd64.buildinfo
+ 9fa896c30a8d90f7c45ec5e7054bf3daccf3815229f159afa605417100d41cbf 1391628 jm-util_0.3.6-1_amd64.deb
+Files:
+ 0de0e4e4d59bd38d054c355a07c2f928 760316 debug optional jm-util-dbgsym_0.3.6-1_amd64.deb
+ 80da3b0026acccf33765677bbe3b0431 5953 misc optional jm-util_0.3.6-1_amd64.buildinfo
+ 4e7ce4672fe43694f7450050499ab8a1 1391628 misc optional jm-util_0.3.6-1_amd64.deb
+
+-----BEGIN PGP SIGNATURE-----
+
+iIsEARYKADMWIQT76B4BHrs3ymkcWR8rUkGDpNfZCAUCaotUwRUcam1hdGVqa2Ew
+MUBnbWFpbC5jb20ACgkQK1JBg6TX2QguyQEAwL/0u8D+B2g+X4e9m9R4p/AY2VIy
+hk3tagKMkhDKk4wBAM6pPn2MSGZ7D+uJN563iKd7ueCijJTdfSEvkdyWX7sI
+=j0Ek
+-----END PGP SIGNATURE-----
