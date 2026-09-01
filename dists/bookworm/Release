@@ -6,9 +6,9 @@ Codename: bookworm
 Architectures: all amd64
 Components: main
 Description: Debian 12 Jan Matejka's PPA
-Date: Sun, 23 Aug 2026 20:16:23 +0000
+Date: Tue, 01 Sep 2026 21:09:40 +0000
 MD5Sum:
- c90add12963bb8e5a7e2466dd5258a72              203 Release
+ 2b44414317a3442c82b60f45997c8e1e              203 Release
  faee13e6b4ee37dedb49feb0d0164b72             2253 main/Packages
  4b306242599b4152fbef1c77abf02c06              763 main/Packages.gz
  5a244cb10892c65963943d1286da4672             1196 main/Packages.xz
@@ -17,7 +17,7 @@ MD5Sum:
  577491f778f18459d57d60c8ec190109              523 main/binary-amd64/Packages
  04033e385746ca504e70fe618efcb8db              484 main/binary-amd64/Packages.xz
 SHA1:
- 6d308e3682c9cfeccdc87382ad3a114f229a77fb              203 Release
+ 4cbbec3238f94ea4dfb5e531b5b9f00654736219              203 Release
  8acd763daf25dc07583b26cad34d5ab3fa66a829             2253 main/Packages
  7b5d33da1e1bf3fbf4d888913d2ae6932832a0aa              763 main/Packages.gz
  bfebd8cffe81df101d2915e803b6a8dd50cc107b             1196 main/Packages.xz
@@ -26,7 +26,7 @@ SHA1:
  7985d1d753d29c931f663ec34e739f63a09c3bb2              523 main/binary-amd64/Packages
  54ed693a241e022c8b3d8fe63e0248f752cc905c              484 main/binary-amd64/Packages.xz
 SHA256:
- 91ae5cad3f5a0d59cedc612d4cbbf43d270cb63ed132d3c999accdd38a41d3b6              203 Release
+ 8fb397f2c69d81e86ca68faae232d33f34791d267743367f414c5be297d93349              203 Release
  8703aa3d45d42afa31e5b21c947ad66fbcbe11a7ddaaa24e274dbdbce1262df1             2253 main/Packages
  fcda8caaee99c0b4fd64ec1f9ea068dacdac96a90fbfbdf7b6335129701885f3              763 main/Packages.gz
  f69750ec8580bd1c1224a82a851854b3024fdf28e74f4e64a43568b4ddd636a7             1196 main/Packages.xz
@@ -35,7 +35,7 @@ SHA256:
  a85b19172954aeba240ae1508783e975b44a9a47a36237ab6604a2e8bcfe0922              523 main/binary-amd64/Packages
  56bef8b5a08a057b2f402ccf53a4f78c10a601961fd51bce283ff1b4943097c7              484 main/binary-amd64/Packages.xz
 SHA512:
- 57f71e36c60027c92e980c40474fde3ea783b80e1e1b5a6b1d84342a79a11dd484a5369b6390eeeca90a20c8d076167f1b97c3e48e0488a61bba911c53ff5b13              203 Release
+ 4e92145fe3389334595f122f43f7747ceea7236d38e432bd95d0f9371e699d0ab1307951092edaa8b1d03c967e04f1ffc0d444ffc66cc054f4991f8e45798e91              203 Release
  bc7ae1915fd27edb1dd364bcfe75a17b3f3757c5657246ff09587f66c91c523056252d6bb322ac93ce775660764858e82835f7468990f8ab2bb8b524e4e7d9cf             2253 main/Packages
  fd13563c9c02c50762f3aeef3cbeda356499cae7fac3d46ef926f4e48267b102152431399a605fadda37faa4ab992715fa979aaf9f0051176ae9454982f61324              763 main/Packages.gz
  5894ad0518f914ce74131da1b9fa067f54cdf2cea64f6e39c76ebebf28727426ee9fd0716d3606a8d9b4b93b7d7594b6a9dfa12c9ea6a5226f5fd8d5a6652153             1196 main/Packages.xz
