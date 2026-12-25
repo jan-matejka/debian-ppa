@@ -1,0 +1,120 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Format: 1.8
+Date: Fri, 25 Dec 2026 06:13:25 +0100
+Source: jm-util
+Binary: gytter jm-util jm-util-alias jm-util-alias-dbgsym jm-util-claude jm-util-core jm-util-core-dbgsym jm-util-git-lint jm-util-git-lint-dbgsym jm-util-p jm-util-toml jm-util-versionator komitr
+Architecture: all amd64
+Version: 0.5.0-1
+Distribution: unstable
+Urgency: medium
+Maintainer: Jan Matějka <jan@matejka.ninja>
+Changed-By: Jan Matejka <jmatejka01@gmail.com>
+Description:
+ gytter     - jm-util git helpers
+ jm-util    - jm-util
+ jm-util-alias - jm-util shell aliases as real commands
+ jm-util-claude - jm-util fully isolated Claude Code runner
+ jm-util-core - jm-util core utilities and dispatcher
+ jm-util-git-lint - jm-util git-lint
+ jm-util-p  - jm-util podman project helpers
+ jm-util-toml - jm-util toml reader
+ jm-util-versionator - jm-util Debian version generator
+ komitr     - git commit helper
+Changes:
+ jm-util (0.5.0-1) unstable; urgency=medium
+ .
+   [ Jan Matějka ]
+   * ft:git-cif: add lcpp trimming options
+   * ft:git-cif: add scope-rewrite rules
+   * fx:git-cif: a number of fixes addressing inconsistencies between -d and non -d mode
+   * ft:.github: add concurrency guard
+   * ft: add module README's
+   * ft:jm-claude
+   * ft:git-suite
+   * ft:jm-alias: add x=xargs
+   * rf:core: splits commons
+   * ft:core: add has_opt to prelude
+   * ft:git-cif!:
+   * fx:git-suite: make check
+   * ft: simplify build
+   * ft:git-suite/git-l: print name-rev instead of hash
+   * ft:git-suite/git-l: add the tip
+   * ft:git-suite/git-l: limit the commit amount based on terminal size
+   * fx:jm-alias: ls aliases use --color=auto
+   * ft:#build: add man 7 support
+   * ft:toml: add
+   * ft:jm-claude: --account default to toml
+   * rf:jm-claude: has_opt
+   * ft:jm-claude: any topology
+   * ft:git-suite/git-l: main branch limit
+   * ft:git-suite/git-cl: add
+   * ft:git-cif/git-cif-todo.7: add
+   * ft:git-cif: add -u option
+   * ft:git-cif/git-cif: add -h option
+   * rf:git-cif#test: split
+   * rf:git-cif: toml
+   * fx:jm-claude: -i - read account from toml only under $o_workdir
+   * fx:jm-claude: LOCAL_DIR needs to be keyed by COMMON_DIR as well
+   * ft:jm-claude: account scoping
+   * fx:jm-claude: typo
+   * fx:core/jm-tmux-dmenu: _ is valid tmux session character
+   * ft: Introduce komitr, gyttr, and split debian packaging
+   * ft(jm-p): assorted podman and podman-compose aliases
+   * core/jm-container-env-setup: / is not a valid TAG character
+   * ft:jm-claude: rework
+   * fx:jm-alias#test: test update
+Checksums-Sha1:
+ d18f329ef61f897bd718b9fcf0a77b1d7654f2ab 6744 gytter_0.5.0-1_all.deb
+ 90596e31813bf5e0d1e3a522060fc6a828cc22fb 597888 jm-util-alias-dbgsym_0.5.0-1_amd64.deb
+ ede39e24ca261131ab380430eacc6bc3c68aa41d 103452 jm-util-alias_0.5.0-1_amd64.deb
+ 378a3ee858cf71b6c9e7e9c128e184d3dd5a4f70 25264 jm-util-claude_0.5.0-1_all.deb
+ 1c49bdbd69c532452aee88c6d54b66adea71a470 18812 jm-util-core-dbgsym_0.5.0-1_amd64.deb
+ 98ca811d7d4fed12d97eaf43f4b0abc26e67892d 156428 jm-util-core_0.5.0-1_amd64.deb
+ 1feb51e82476a90160a052dd4b1f4de0d50bf11e 156160 jm-util-git-lint-dbgsym_0.5.0-1_amd64.deb
+ 3a4d03d2fc2eebf94885dd873b797d4adf3cdbf2 1252564 jm-util-git-lint_0.5.0-1_amd64.deb
+ 15562ee8fc7f86dc0901ac7e0d7a65414a874241 5756 jm-util-p_0.5.0-1_all.deb
+ e3c47393bde3c3d0bc7302c94b8d0d903b1cdf40 4848 jm-util-toml_0.5.0-1_all.deb
+ 4bcfbdb9b3a0afed8489e7e0ca612399995043a3 5888 jm-util-versionator_0.5.0-1_all.deb
+ fdc2a9e2e81d09154b8aa7502958773f1732def3 3136 jm-util_0.5.0-1_all.deb
+ 1638af86349056b4b530ec199efc260a81505e62 8924 jm-util_0.5.0-1_amd64.buildinfo
+ 3a64ff3bfb9a1450719a07b05e7c9018697c4ea7 8712 komitr_0.5.0-1_all.deb
+Checksums-Sha256:
+ b44dab69e5bac4bc76ea0eee5a8eab5be212d200bb431193a8cec5f582f73cea 6744 gytter_0.5.0-1_all.deb
+ 703e64f287892d89a5e0ffe42f7cebd9a5d408dc4d5f9a8fdaa2ee4e3de0d9f3 597888 jm-util-alias-dbgsym_0.5.0-1_amd64.deb
+ ac187d29200e07c79251c23a9db18fedea3c11c96b595415b42845b2a398a66d 103452 jm-util-alias_0.5.0-1_amd64.deb
+ c848c7221d14156cff747853e14c97e0605c85d857b8e2ba4bafdf3a8b31397d 25264 jm-util-claude_0.5.0-1_all.deb
+ 656bff66a762767b094d9ad1cad8d51cd610895a31d8a25c08990cd56ac5278b 18812 jm-util-core-dbgsym_0.5.0-1_amd64.deb
+ 5f012f9e75d24db50c91479a068088e389080fccd904861f569637d9ba04b8ab 156428 jm-util-core_0.5.0-1_amd64.deb
+ cea5045850b21dc2fb0cf987fe04adc522ecf538a19c33366dadb902f5388a10 156160 jm-util-git-lint-dbgsym_0.5.0-1_amd64.deb
+ 3ecaefd55999a7542b791f320c77b2e8f9a7d8a25828f8787cb990862d797e4c 1252564 jm-util-git-lint_0.5.0-1_amd64.deb
+ 1aa32f119617a29df9b81b25070736ec607f4c42e56057702405f9ff141acbb9 5756 jm-util-p_0.5.0-1_all.deb
+ 77a4da8dd2db15931ec6ab88eb3707426c0ceb1cd295f71418e5442da4d7cba3 4848 jm-util-toml_0.5.0-1_all.deb
+ 9975b5006d5d2a3038c177ad153b79c6f3d3b08d80a9afdd82fbc675facaaf01 5888 jm-util-versionator_0.5.0-1_all.deb
+ f8e51c503b275ed96f403b7998adf6f9a8a51f14e66be3329c45dc565e610719 3136 jm-util_0.5.0-1_all.deb
+ 1246157b764f7bdc14a3aace20b5cefa6f3556a2302a0abbe362675bf0763104 8924 jm-util_0.5.0-1_amd64.buildinfo
+ d8890e5b747f37fdbc48db8f6693f9011e52548e6dbf8f90f3100bbe936ae414 8712 komitr_0.5.0-1_all.deb
+Files:
+ 5561b7bdad8b325fa6fc72094afae391 6744 misc optional gytter_0.5.0-1_all.deb
+ d811bce86c87892f160fee8e2e81384f 597888 debug optional jm-util-alias-dbgsym_0.5.0-1_amd64.deb
+ 65bf69431beb40966f84d8188b9a769b 103452 misc optional jm-util-alias_0.5.0-1_amd64.deb
+ 0794fd7774bb5e475a87ec3895715adc 25264 misc optional jm-util-claude_0.5.0-1_all.deb
+ 7c24d9728abfe0e7f02897a5fe73f6d7 18812 debug optional jm-util-core-dbgsym_0.5.0-1_amd64.deb
+ 8d4d84c6d3fc2bd07d96bc7db19bc93c 156428 misc optional jm-util-core_0.5.0-1_amd64.deb
+ e95a3d298ee968444e70c1b34d925820 156160 debug optional jm-util-git-lint-dbgsym_0.5.0-1_amd64.deb
+ b5e3b42023d62d2cd1cf22e0fdcbc3cb 1252564 misc optional jm-util-git-lint_0.5.0-1_amd64.deb
+ 95506966550a9bc742dfe21a2a6ce3e3 5756 misc optional jm-util-p_0.5.0-1_all.deb
+ 243b745273811de428ab459602223beb 4848 misc optional jm-util-toml_0.5.0-1_all.deb
+ fd0dda10c1a5b58ea57c64f37c98f831 5888 misc optional jm-util-versionator_0.5.0-1_all.deb
+ 967fc83408353571f10ccb201da261c0 3136 misc optional jm-util_0.5.0-1_all.deb
+ b148468b5ebf32197a031b6d3200e6b3 8924 misc optional jm-util_0.5.0-1_amd64.buildinfo
+ 833eb125edc608fd84391f49cd86deae 8712 misc optional komitr_0.5.0-1_all.deb
+
+-----BEGIN PGP SIGNATURE-----
+
+iIsEARYKADMWIQT76B4BHrs3ymkcWR8rUkGDpNfZCAUCay37zBUcam1hdGVqa2Ew
+MUBnbWFpbC5jb20ACgkQK1JBg6TX2QjSIgD+OlC+K/+yLmZ2IgLXFtPFHzwRF6ZP
+ewEL3rKLnh7VO9IBAP+z/yVpktgD8u7uqqTmxuGHyfPntmWd7g63Un5zThsP
+=Aj8W
+-----END PGP SIGNATURE-----
