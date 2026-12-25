@@ -1,0 +1,83 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Format: 1.8
+Date: Fri, 25 Dec 2026 10:59:32 +0100
+Source: jm-util
+Binary: gytter jm-util jm-util-alias jm-util-alias-dbgsym jm-util-claude jm-util-core jm-util-core-dbgsym jm-util-git-lint jm-util-git-lint-dbgsym jm-util-p jm-util-toml jm-util-versionator komitr
+Architecture: all amd64
+Version: 0.5.1-1
+Distribution: unstable
+Urgency: medium
+Maintainer: Jan Matějka <jan@matejka.ninja>
+Changed-By: Jan Matejka <jmatejka01@gmail.com>
+Description:
+ gytter     - jm-util git helpers
+ jm-util    - jm-util
+ jm-util-alias - jm-util shell aliases as real commands
+ jm-util-claude - jm-util fully isolated Claude Code runner
+ jm-util-core - jm-util core utilities and dispatcher
+ jm-util-git-lint - jm-util git-lint
+ jm-util-p  - jm-util podman project helpers
+ jm-util-toml - jm-util toml reader
+ jm-util-versionator - jm-util Debian version generator
+ komitr     - git commit helper
+Changes:
+ jm-util (0.5.1-1) unstable; urgency=medium
+ .
+   [ Jan Matějka ]
+   * ft:gytter: subcommands are canonically in long-form with short forms as aliases
+   * ft:gytter/gytr-log: default branch fallback between main/master
+Checksums-Sha1:
+ 42e8a5d2a7a034acabc1cd2fc877e1479b50406f 8880 gytter_0.5.1-1_all.deb
+ f1ad38578a5ae028ea6f2e613ae484d93b695e1f 598068 jm-util-alias-dbgsym_0.5.1-1_amd64.deb
+ 63141741f21f5a0908b6ace0759ca4210178f97f 103452 jm-util-alias_0.5.1-1_amd64.deb
+ 6653c3b124892e8ceec3c48e986dcb35e0c5847a 25332 jm-util-claude_0.5.1-1_all.deb
+ 3225f0b851a7a4c807b230eb245c6c4abc24c5c0 18816 jm-util-core-dbgsym_0.5.1-1_amd64.deb
+ 130a1ac89993f6b45128acbd3d8f01c80f24ff8f 156496 jm-util-core_0.5.1-1_amd64.deb
+ 610c4a6711c0d85438fd0a15489ed2341aa8f326 156144 jm-util-git-lint-dbgsym_0.5.1-1_amd64.deb
+ 94e0c64759d208d92434e5f1f14bd6e9a5f8bf24 1252940 jm-util-git-lint_0.5.1-1_amd64.deb
+ 6955bbf5ed900a554e17b219b7ac0ac765a078b4 5836 jm-util-p_0.5.1-1_all.deb
+ 6606d5ba738ef98b727ca8e301b69f8c798da1be 4936 jm-util-toml_0.5.1-1_all.deb
+ 91c36745f1f68d7a03017d56f59290207a2a47a1 5976 jm-util-versionator_0.5.1-1_all.deb
+ 60a96fb48f92e7f879957a28c1c595c5efe62348 3224 jm-util_0.5.1-1_all.deb
+ 7e2da01b2d7fdecf2dfc43e43ced78bd8bb045f3 8924 jm-util_0.5.1-1_amd64.buildinfo
+ 946fc8443cf1a16e98eb20cfed2b959bb0b2596e 8800 komitr_0.5.1-1_all.deb
+Checksums-Sha256:
+ 2569b3a4ad8d11ce1243ea2c1ac49f15640aa00f766fb3876eceda191d429318 8880 gytter_0.5.1-1_all.deb
+ cd5a11cdc8895f717a4512429f1311f65c2050c9348ef266c6ae22f1228e5659 598068 jm-util-alias-dbgsym_0.5.1-1_amd64.deb
+ 4108712e4e3ebd932705112f75b833836db5d4520f3460c390872f689cf11d1a 103452 jm-util-alias_0.5.1-1_amd64.deb
+ 65cd7ef86d805db0e74137a5f1caf056046e70eaa1c43b5dcc3723c805dc35d3 25332 jm-util-claude_0.5.1-1_all.deb
+ fd54047e4295a9467f86d8ad3548f561b0783f6f7eeb39f0b560b783ec4d7a59 18816 jm-util-core-dbgsym_0.5.1-1_amd64.deb
+ 279dcdaa7d65378103e106e79986024263b689c52a1ce13b5d7b88ceed335ef7 156496 jm-util-core_0.5.1-1_amd64.deb
+ 460384d419a3420df31c47050223b9d27bffe201b99d600888d4fcca94551260 156144 jm-util-git-lint-dbgsym_0.5.1-1_amd64.deb
+ af776af58bff24e3b1ef34fbbbbfa47d6b2b2d48b284c6d86d60d63d2e1f5cb0 1252940 jm-util-git-lint_0.5.1-1_amd64.deb
+ b512837f24e13eb4081be8a52598b352e9c053b0ca7bec48ce8ff3c87cde79b9 5836 jm-util-p_0.5.1-1_all.deb
+ fc216eaf0bd8ad8a6b018fec393268796ce0a79a0e3f1749b8efe16e5a9e1aa2 4936 jm-util-toml_0.5.1-1_all.deb
+ 843a744df139f0783cc949b81327a8644e2758847400e6c03132755ed2e71349 5976 jm-util-versionator_0.5.1-1_all.deb
+ 92669e4393da8e963e2cb094338facbc2eb3083f0bb24ed0faef19c1bdcb5d28 3224 jm-util_0.5.1-1_all.deb
+ 594f8369d610bea1b33583bc323927356659cb4a01e12deeb769248bc664e0bc 8924 jm-util_0.5.1-1_amd64.buildinfo
+ 22eaa10d9686614231f18c2e60d073ba3d805e1e9e28ec1b030207055e38f10b 8800 komitr_0.5.1-1_all.deb
+Files:
+ a571948b0a0777700c8062c369aad045 8880 misc optional gytter_0.5.1-1_all.deb
+ aa7107ffc68e42fb3abbf06dd800c2de 598068 debug optional jm-util-alias-dbgsym_0.5.1-1_amd64.deb
+ 90eedc8ea41c48a6d5e5a284341ee21c 103452 misc optional jm-util-alias_0.5.1-1_amd64.deb
+ 693d1a7eb42e0009308462dae0b66b39 25332 misc optional jm-util-claude_0.5.1-1_all.deb
+ 1cd7cbbe2e811ddf93a39e2003912432 18816 debug optional jm-util-core-dbgsym_0.5.1-1_amd64.deb
+ 30c1d478a30007de6e44c18e65e79b75 156496 misc optional jm-util-core_0.5.1-1_amd64.deb
+ c57ea9d1cea449eda7927f472099d600 156144 debug optional jm-util-git-lint-dbgsym_0.5.1-1_amd64.deb
+ 4246bb6184b8e7ee5a5f765cb491bfa9 1252940 misc optional jm-util-git-lint_0.5.1-1_amd64.deb
+ 67628c9425fe712480fc3094518bef94 5836 misc optional jm-util-p_0.5.1-1_all.deb
+ 3ee373ab3d3c776598efc96d40cbc28c 4936 misc optional jm-util-toml_0.5.1-1_all.deb
+ e4124407f9a3eccc9c9d9080e2313843 5976 misc optional jm-util-versionator_0.5.1-1_all.deb
+ 6c9138dc15891928399f9ddef1f2d1bd 3224 misc optional jm-util_0.5.1-1_all.deb
+ e96ab8a0e524e9a472eb500741a24e5a 8924 misc optional jm-util_0.5.1-1_amd64.buildinfo
+ a25f8db59d549b35de94d1f9cc8ed2df 8800 misc optional komitr_0.5.1-1_all.deb
+
+-----BEGIN PGP SIGNATURE-----
+
+iIsEARYKADMWIQT76B4BHrs3ymkcWR8rUkGDpNfZCAUCay4+txUcam1hdGVqa2Ew
+MUBnbWFpbC5jb20ACgkQK1JBg6TX2QjVtwEAygfR6/cKtL5zWeu3jJZYB2+Etb5K
+abQjyCsleyDroscA/0dxqgs8WdKUMQzUvUjZG34LaaUjHyyhdX7GMyrHiTIF
+=6w2b
+-----END PGP SIGNATURE-----
