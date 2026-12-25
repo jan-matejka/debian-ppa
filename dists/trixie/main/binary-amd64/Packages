@@ -30,6 +30,23 @@ Priority: optional
 Description: jm-util git helpers
  gytr-cl, gytr-l - assorted git helpers.
 
+Package: gytter
+Source: jm-util
+Version: 0.5.1-1
+Architecture: all
+Maintainer: Jan Matějka <jan@matejka.ninja>
+Installed-Size: 56
+Depends: zsh, jm-util-core (>= 0.5.1-1)
+Filename: dists/trixie/main/binary-amd64/gytter_0.5.1-1_all.deb
+Size: 8880
+MD5sum: a571948b0a0777700c8062c369aad045
+SHA1: 42e8a5d2a7a034acabc1cd2fc877e1479b50406f
+SHA256: 2569b3a4ad8d11ce1243ea2c1ac49f15640aa00f766fb3876eceda191d429318
+Section: misc
+Priority: optional
+Description: jm-util git helpers
+ gytr-clone, gytr-log - assorted git helpers.
+
 Package: jm-util
 Version: 0.2.0-1
 Architecture: amd64
@@ -196,6 +213,22 @@ Priority: optional
 Description: jm-util
  Metapackage pulling in the full jm-util collection of personal utilities.
 
+Package: jm-util
+Version: 0.5.1-1
+Architecture: all
+Maintainer: Jan Matějka <jan@matejka.ninja>
+Installed-Size: 9
+Depends: jm-util-core (= 0.5.1-1), jm-util-git-lint (= 0.5.1-1), jm-util-alias (= 0.5.1-1), jm-util-claude (= 0.5.1-1), jm-util-p (= 0.5.1-1), jm-util-toml (= 0.5.1-1), jm-util-versionator (= 0.5.1-1), komitr (= 0.5.1-1), gytter (= 0.5.1-1)
+Filename: dists/trixie/main/binary-amd64/jm-util_0.5.1-1_all.deb
+Size: 3224
+MD5sum: 6c9138dc15891928399f9ddef1f2d1bd
+SHA1: 60a96fb48f92e7f879957a28c1c595c5efe62348
+SHA256: 92669e4393da8e963e2cb094338facbc2eb3083f0bb24ed0faef19c1bdcb5d28
+Section: misc
+Priority: optional
+Description: jm-util
+ Metapackage pulling in the full jm-util collection of personal utilities.
+
 Package: jm-util-alias
 Source: jm-util
 Version: 0.5.0-1
@@ -208,6 +241,24 @@ Size: 103452
 MD5sum: 65bf69431beb40966f84d8188b9a769b
 SHA1: ede39e24ca261131ab380430eacc6bc3c68aa41d
 SHA256: ac187d29200e07c79251c23a9db18fedea3c11c96b595415b42845b2a398a66d
+Section: misc
+Priority: optional
+Description: jm-util shell aliases as real commands
+ Shell aliases exposed as real commands so they can be passed to xargs,
+ exec, etc.
+
+Package: jm-util-alias
+Source: jm-util
+Version: 0.5.1-1
+Architecture: amd64
+Maintainer: Jan Matějka <jan@matejka.ninja>
+Installed-Size: 458
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 4.3), libstdc++6 (>= 13.1), jm-util-core (>= 0.5.1-1)
+Filename: dists/trixie/main/binary-amd64/jm-util-alias_0.5.1-1_amd64.deb
+Size: 103452
+MD5sum: 90eedc8ea41c48a6d5e5a284341ee21c
+SHA1: 63141741f21f5a0908b6ace0759ca4210178f97f
+SHA256: 4108712e4e3ebd932705112f75b833836db5d4520f3460c390872f689cf11d1a
 Section: misc
 Priority: optional
 Description: jm-util shell aliases as real commands
@@ -232,6 +283,24 @@ Priority: optional
 Description: debug symbols for jm-util-alias
 Build-Ids: cce6920a0113a952301d7d8a6c1bd949a7257123
 
+Package: jm-util-alias-dbgsym
+Source: jm-util
+Version: 0.5.1-1
+Auto-Built-Package: debug-symbols
+Architecture: amd64
+Maintainer: Jan Matějka <jan@matejka.ninja>
+Installed-Size: 1090
+Depends: jm-util-alias (= 0.5.1-1)
+Filename: dists/trixie/main/binary-amd64/jm-util-alias-dbgsym_0.5.1-1_amd64.deb
+Size: 598068
+MD5sum: aa7107ffc68e42fb3abbf06dd800c2de
+SHA1: f1ad38578a5ae028ea6f2e613ae484d93b695e1f
+SHA256: cd5a11cdc8895f717a4512429f1311f65c2050c9348ef266c6ae22f1228e5659
+Section: debug
+Priority: optional
+Description: debug symbols for jm-util-alias
+Build-Ids: 6b58cef27d6ae0e55de67dc6f30e064c239e835a
+
 Package: jm-util-claude
 Source: jm-util
 Version: 0.5.0-1
@@ -244,6 +313,23 @@ Size: 25264
 MD5sum: 0794fd7774bb5e475a87ec3895715adc
 SHA1: 378a3ee858cf71b6c9e7e9c128e184d3dd5a4f70
 SHA256: c848c7221d14156cff747853e14c97e0605c85d857b8e2ba4bafdf3a8b31397d
+Section: misc
+Priority: optional
+Description: jm-util fully isolated Claude Code runner
+ Runs Claude Code fully isolated from the host git-dir.
+
+Package: jm-util-claude
+Source: jm-util
+Version: 0.5.1-1
+Architecture: all
+Maintainer: Jan Matějka <jan@matejka.ninja>
+Installed-Size: 89
+Depends: zsh, jm-util-core (>= 0.5.1-1), jm-util-toml (>= 0.5.1-1)
+Filename: dists/trixie/main/binary-amd64/jm-util-claude_0.5.1-1_all.deb
+Size: 25332
+MD5sum: 693d1a7eb42e0009308462dae0b66b39
+SHA1: 6653c3b124892e8ceec3c48e986dcb35e0c5847a
+SHA256: 65cd7ef86d805db0e74137a5f1caf056046e70eaa1c43b5dcc3723c805dc35d3
 Section: misc
 Priority: optional
 Description: jm-util fully isolated Claude Code runner
@@ -267,6 +353,24 @@ Description: jm-util core utilities and dispatcher
  The jm dispatcher, jm_prelude, and the miscellaneous single-purpose
  utilities shared by the rest of the jm-util collection.
 
+Package: jm-util-core
+Source: jm-util
+Version: 0.5.1-1
+Architecture: amd64
+Maintainer: Jan Matějka <jan@matejka.ninja>
+Installed-Size: 414
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 4.2), zsh, xdgenv
+Filename: dists/trixie/main/binary-amd64/jm-util-core_0.5.1-1_amd64.deb
+Size: 156496
+MD5sum: 30c1d478a30007de6e44c18e65e79b75
+SHA1: 130a1ac89993f6b45128acbd3d8f01c80f24ff8f
+SHA256: 279dcdaa7d65378103e106e79986024263b689c52a1ce13b5d7b88ceed335ef7
+Section: misc
+Priority: optional
+Description: jm-util core utilities and dispatcher
+ The jm dispatcher, jm_prelude, and the miscellaneous single-purpose
+ utilities shared by the rest of the jm-util collection.
+
 Package: jm-util-core-dbgsym
 Source: jm-util
 Version: 0.5.0-1
@@ -280,6 +384,24 @@ Size: 18812
 MD5sum: 7c24d9728abfe0e7f02897a5fe73f6d7
 SHA1: 1c49bdbd69c532452aee88c6d54b66adea71a470
 SHA256: 656bff66a762767b094d9ad1cad8d51cd610895a31d8a25c08990cd56ac5278b
+Section: debug
+Priority: optional
+Description: debug symbols for jm-util-core
+Build-Ids: f45849cd2bf5ecdb4ed4f9be1a5af44ece55ac7b
+
+Package: jm-util-core-dbgsym
+Source: jm-util
+Version: 0.5.1-1
+Auto-Built-Package: debug-symbols
+Architecture: amd64
+Maintainer: Jan Matějka <jan@matejka.ninja>
+Installed-Size: 116
+Depends: jm-util-core (= 0.5.1-1)
+Filename: dists/trixie/main/binary-amd64/jm-util-core-dbgsym_0.5.1-1_amd64.deb
+Size: 18816
+MD5sum: 1cd7cbbe2e811ddf93a39e2003912432
+SHA1: 3225f0b851a7a4c807b230eb245c6c4abc24c5c0
+SHA256: fd54047e4295a9467f86d8ad3548f561b0783f6f7eeb39f0b560b783ec4d7a59
 Section: debug
 Priority: optional
 Description: debug symbols for jm-util-core
@@ -464,6 +586,23 @@ Priority: optional
 Description: jm-util git-lint
  git-lint - lint a git repository/commits.
 
+Package: jm-util-git-lint
+Source: jm-util
+Version: 0.5.1-1
+Architecture: amd64
+Maintainer: Jan Matějka <jan@matejka.ninja>
+Installed-Size: 3941
+Depends: libc6 (>= 2.39), libgcc-s1 (>= 4.2)
+Filename: dists/trixie/main/binary-amd64/jm-util-git-lint_0.5.1-1_amd64.deb
+Size: 1252940
+MD5sum: 4246bb6184b8e7ee5a5f765cb491bfa9
+SHA1: 94e0c64759d208d92434e5f1f14bd6e9a5f8bf24
+SHA256: af776af58bff24e3b1ef34fbbbbfa47d6b2b2d48b284c6d86d60d63d2e1f5cb0
+Section: misc
+Priority: optional
+Description: jm-util git-lint
+ git-lint - lint a git repository/commits.
+
 Package: jm-util-git-lint-dbgsym
 Source: jm-util
 Version: 0.5.0-1
@@ -477,6 +616,24 @@ Size: 156160
 MD5sum: e95a3d298ee968444e70c1b34d925820
 SHA1: 1feb51e82476a90160a052dd4b1f4de0d50bf11e
 SHA256: cea5045850b21dc2fb0cf987fe04adc522ecf538a19c33366dadb902f5388a10
+Section: debug
+Priority: optional
+Description: debug symbols for jm-util-git-lint
+Build-Ids: 8ec00c395ad7ae2b7b56d39a4d2be9277ce22603
+
+Package: jm-util-git-lint-dbgsym
+Source: jm-util
+Version: 0.5.1-1
+Auto-Built-Package: debug-symbols
+Architecture: amd64
+Maintainer: Jan Matějka <jan@matejka.ninja>
+Installed-Size: 1351
+Depends: jm-util-git-lint (= 0.5.1-1)
+Filename: dists/trixie/main/binary-amd64/jm-util-git-lint-dbgsym_0.5.1-1_amd64.deb
+Size: 156144
+MD5sum: c57ea9d1cea449eda7927f472099d600
+SHA1: 610c4a6711c0d85438fd0a15489ed2341aa8f326
+SHA256: 460384d419a3420df31c47050223b9d27bffe201b99d600888d4fcca94551260
 Section: debug
 Priority: optional
 Description: debug symbols for jm-util-git-lint
@@ -499,6 +656,23 @@ Priority: optional
 Description: jm-util podman project helpers
  Helpers for naming and debugging podman-based project containers.
 
+Package: jm-util-p
+Source: jm-util
+Version: 0.5.1-1
+Architecture: all
+Maintainer: Jan Matějka <jan@matejka.ninja>
+Installed-Size: 36
+Depends: zsh, jm-util-core (>= 0.5.1-1)
+Filename: dists/trixie/main/binary-amd64/jm-util-p_0.5.1-1_all.deb
+Size: 5836
+MD5sum: 67628c9425fe712480fc3094518bef94
+SHA1: 6955bbf5ed900a554e17b219b7ac0ac765a078b4
+SHA256: b512837f24e13eb4081be8a52598b352e9c053b0ca7bec48ce8ff3c87cde79b9
+Section: misc
+Priority: optional
+Description: jm-util podman project helpers
+ Helpers for naming and debugging podman-based project containers.
+
 Package: jm-util-toml
 Source: jm-util
 Version: 0.5.0-1
@@ -511,6 +685,23 @@ Size: 4848
 MD5sum: 243b745273811de428ab459602223beb
 SHA1: e3c47393bde3c3d0bc7302c94b8d0d903b1cdf40
 SHA256: 77a4da8dd2db15931ec6ab88eb3707426c0ceb1cd295f71418e5442da4d7cba3
+Section: misc
+Priority: optional
+Description: jm-util toml reader
+ jm-toml-get - read values out of a TOML file.
+
+Package: jm-util-toml
+Source: jm-util
+Version: 0.5.1-1
+Architecture: all
+Maintainer: Jan Matějka <jan@matejka.ninja>
+Installed-Size: 16
+Depends: zsh, yq-go, jm-util-core (>= 0.5.1-1)
+Filename: dists/trixie/main/binary-amd64/jm-util-toml_0.5.1-1_all.deb
+Size: 4936
+MD5sum: 3ee373ab3d3c776598efc96d40cbc28c
+SHA1: 6606d5ba738ef98b727ca8e301b69f8c798da1be
+SHA256: fc216eaf0bd8ad8a6b018fec393268796ce0a79a0e3f1749b8efe16e5a9e1aa2
 Section: misc
 Priority: optional
 Description: jm-util toml reader
@@ -533,6 +724,23 @@ Priority: optional
 Description: jm-util Debian version generator
  Generates a Debian compatible version from a git repository.
 
+Package: jm-util-versionator
+Source: jm-util
+Version: 0.5.1-1
+Architecture: all
+Maintainer: Jan Matějka <jan@matejka.ninja>
+Installed-Size: 19
+Depends: zsh
+Filename: dists/trixie/main/binary-amd64/jm-util-versionator_0.5.1-1_all.deb
+Size: 5976
+MD5sum: e4124407f9a3eccc9c9d9080e2313843
+SHA1: 91c36745f1f68d7a03017d56f59290207a2a47a1
+SHA256: 843a744df139f0783cc949b81327a8644e2758847400e6c03132755ed2e71349
+Section: misc
+Priority: optional
+Description: jm-util Debian version generator
+ Generates a Debian compatible version from a git repository.
+
 Package: komitr
 Source: jm-util
 Version: 0.5.0-1
@@ -545,6 +753,24 @@ Size: 8712
 MD5sum: 833eb125edc608fd84391f49cd86deae
 SHA1: 3a64ff3bfb9a1450719a07b05e7c9018697c4ea7
 SHA256: d8890e5b747f37fdbc48db8f6693f9011e52548e6dbf8f90f3100bbe936ae414
+Section: misc
+Priority: optional
+Description: git commit helper
+ Git commit helper to pre-fill the commit message with the longest common
+ prefix path of the files being committed.
+
+Package: komitr
+Source: jm-util
+Version: 0.5.1-1
+Architecture: all
+Maintainer: Jan Matějka <jan@matejka.ninja>
+Installed-Size: 28
+Depends: zsh, jm-util-core (>= 0.5.1-1), jm-util-toml (>= 0.5.1-1)
+Filename: dists/trixie/main/binary-amd64/komitr_0.5.1-1_all.deb
+Size: 8800
+MD5sum: a25f8db59d549b35de94d1f9cc8ed2df
+SHA1: 946fc8443cf1a16e98eb20cfed2b959bb0b2596e
+SHA256: 22eaa10d9686614231f18c2e60d073ba3d805e1e9e28ec1b030207055e38f10b
 Section: misc
 Priority: optional
 Description: git commit helper
